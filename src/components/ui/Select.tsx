@@ -4,6 +4,7 @@ import { cn } from "@/lib/utils"
 export interface SelectProps
   extends React.SelectHTMLAttributes<HTMLSelectElement> {
   options: string[]
+  placeholder?: string
 }
 
 const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
